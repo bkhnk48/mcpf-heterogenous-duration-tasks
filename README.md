@@ -40,7 +40,7 @@ The Start-Kit planner now maintains a per-agent wait counter:
 All commands below assume you are at repository root:
 
 ```bash
-cd btktlt
+cd btKTLT
 ```
 
 ## Build modified Start-Kit
